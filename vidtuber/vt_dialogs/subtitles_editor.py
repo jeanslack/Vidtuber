@@ -54,7 +54,8 @@ class SubtitleEditor(wx.Dialog):
                  "tr": _("Turkish"),
                  "sq": _("Albanian"),
                  "zh": _("Chinese"),
-                 }
+                 "ja": _("Japanese"),
+              }
 
     def __init__(self, parent, data):
         """
