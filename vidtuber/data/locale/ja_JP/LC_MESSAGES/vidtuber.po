@@ -1,0 +1,1526 @@
+# Translations template for Vidtuber.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the Vidtuber project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Vidtuber 2.1.13\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-28 17:50+0100\n"
+"PO-Revision-Date: 2026-11-30 16:10+0900\n"
+"Last-Translator: coolvitto\n"
+"Language-Team: \n"
+"Language: ja_JP\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.9\n"
+
+#: vidtuber/gui_app.py:198
+#, python-brace-format
+msgid ""
+"Unexpected error while deleting file contents:\n"
+"\n"
+"{0}"
+msgstr ""
+"ファイル内容の削除中に予期しないエラーが発生しました :\n"
+"\n"
+"{0}"
+
+#: vidtuber/vt_dialogs/about_dialog.py:52
+msgid "A simple cross-platform GUI for yt-dlp"
+msgstr "yt-dlp 用のシンプルなクロスプラットフォーム GUI"
+
+#: vidtuber/vt_dialogs/check_new_version.py:63
+msgid "Get Latest Version"
+msgstr "最新バージョンを入手"
+
+#: vidtuber/vt_dialogs/check_new_version.py:67
+msgid "Checking for newer version"
+msgstr "新しいバージョンを確認しています"
+
+#: vidtuber/vt_dialogs/check_new_version.py:94
+msgid ""
+"\n"
+"\n"
+"New releases fix bugs and offer new features."
+msgstr ""
+"\n"
+"\n"
+"新しいリリースではバグが修正され、新機能が追加されます。"
+
+#: vidtuber/vt_dialogs/check_new_version.py:95
+#, python-brace-format
+msgid ""
+"\n"
+"\n"
+"This is Vidtuber v.{0}\n"
+"\n"
+msgstr ""
+"\n"
+"\n"
+"これは Vidtuber v.{0} です\n"
+"\n"
+
+#: vidtuber/vt_dialogs/confirm_dialog.py:61
+msgid "URL Summary"
+msgstr "URL の概要"
+
+#: vidtuber/vt_dialogs/confirm_dialog.py:63
+msgid "Edit command arguments"
+msgstr "コマンド引数を編集"
+
+#: vidtuber/vt_dialogs/confirm_dialog.py:66
+msgid "Command arguments"
+msgstr "コマンド引数"
+
+#: vidtuber/vt_dialogs/confirm_dialog.py:92
+msgid "Confirmation Procedure"
+msgstr "確認手順"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:65
+#, python-brace-format
+msgid "Items in Range \"{0}\" already included in this row"
+msgstr "範囲 \"{0}\" のアイテムは、この行にすでに含まれています"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:70
+#, python-brace-format
+msgid "Index \"{0}\" already included in this row"
+msgstr "インデックス \"{0}\" は、この行にすでに含まれています"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:101
+msgid "Selection"
+msgstr "選択"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:102
+msgid "URL"
+msgstr "URL"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:103 vidtuber/vt_panels/formatcode_id.py:91 vidtuber/vt_panels/textdrop.py:129
+msgid "Title"
+msgstr "タイトル"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:104 vidtuber/vt_panels/textdrop.py:130
+msgid "Type"
+msgstr "種類"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:105
+msgid "Index/Range"
+msgstr "インデックス/範囲"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:143 vidtuber/vt_dialogs/subtitles_editor.py:100
+msgid "Read me"
+msgstr "お読みください"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:153 vidtuber/vt_dialogs/playlist_indexing.py:331 vidtuber/vt_dialogs/playlist_indexing.py:343
+msgid "Add Index/Range"
+msgstr "インデックス/範囲を追加"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:158
+msgid "Index"
+msgstr "インデックス"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:168 vidtuber/vt_dialogs/playlist_indexing.py:184
+msgid "Add"
+msgstr "追加"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:169
+msgid "Add index to the selected playlist. Can be used multiple times."
+msgstr "選択したプレイリストにインデックスを追加します。複数回使用できます。"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:173
+msgid "Range"
+msgstr "範囲"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:186
+msgid "Add range to the selected playlist. Can be used multiple times."
+msgstr "選択したプレイリストに範囲を追加します。複数回使用できます。"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:209 vidtuber/vt_panels/downloader_gui.py:232
+msgid "Playlist Editor"
+msgstr "プレイリストエディタ"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:288
+msgid ""
+"To enable a playlist, check the box in the «Selection» column for each desired row.\n"
+"This will download the title and the playlist containing it. If not any title is present,\n"
+"the playlist will still be downloaded only if the URL refers to a playlist.\n"
+"\n"
+"To index the playlist, use the «Index» and/or «Range» controls and then click the\n"
+"corresponding «Add» button. You can use these controls multiple times for the\n"
+"same selected playlist.\n"
+"\n"
+"To remove a playlist, uncheck the box in the «Selection» column.\n"
+"To remove all settings, click the «Clear» button.\n"
+"To confirm everything, click the «OK» button.\n"
+"\n"
+"Examples:\n"
+"Add item 8 to download only the index 8 of the playlist.\n"
+"Add the range 10-13 to download the playlist's videos within that range.\n"
+"Add 1-3,7,10-13 with which the media at index 1, 2, 3, 7, 10, 11, 12 and 13 will\n"
+"be downloaded."
+msgstr ""
+"プレイリストを有効にするには、対象の各行の «選択» 列のチェックボックスをオンにします。\n"
+"これにより、タイトルとそれを含むプレイリストがダウンロードされます。タイトルが存在しない場合でも、\n"
+"URL がプレイリストを指している場合に限り、プレイリストはダウンロードされます。\n"
+"\n"
+"プレイリストにインデックスを指定するには、«インデックス» や «範囲» のコントロールを使用して、\n"
+"対応する «追加» ボタンをクリックします。これらのコントロールは、\n"
+"同じ選択済みプレイリストに対して複数回使用できます。\n"
+"\n"
+"プレイリストを削除するには、«選択» 列のチェックボックスをオフにします。\n"
+"すべての設定を削除するには、«クリア» ボタンをクリックします。\n"
+"すべてを確定するには、«OK» ボタンをクリックします。\n"
+"\n"
+"例:\n"
+"インデックス 8 を追加すると、プレイリストのインデックス 8 のみがダウンロードされます。\n"
+"範囲 10-13 を追加すると、その範囲内のプレイリストの動画がダウンロードされます。\n"
+"1-3,7,10-13 を追加すると、インデックス 1, 2, 3, 7, 10, 11, 12, 13 のメディアが\n"
+"ダウンロードされます。"
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:384
+#, python-brace-format
+msgid "Added index: \"{0}\""
+msgstr "インデックスを追加しました : \"{0}\""
+
+#: vidtuber/vt_dialogs/playlist_indexing.py:415
+#, python-brace-format
+msgid "Added range indexes: \"{0}-{1}\""
+msgstr "範囲インデックスを追加しました : \"{0}-{1}\""
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:76
+#, python-brace-format
+msgid "Specify the {0} executable"
+msgstr "{0} 実行ファイルを指定"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:79
+#, python-brace-format
+msgid ""
+"Here you can provide the path to the latest version of the {0} executable, this allows you\n"
+"to always keep it up to date."
+msgstr ""
+"ここでは {0} 実行ファイルの最新バージョンへのパスを指定できます。これにより、\n"
+"常に最新の状態に保つことができます。"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:84
+msgid "Enable a custom location to run yt-dlp executable."
+msgstr "yt-dlp 実行ファイルを実行するカスタムの場所を有効にする。"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:88 vidtuber/vt_dialogs/settings_vidtuber.py:115 vidtuber/vt_dialogs/settings_vidtuber.py:127
+#: vidtuber/vt_dialogs/settings_ytdlp.py:123 vidtuber/vt_panels/textdrop.py:262
+msgid "Change"
+msgstr "変更"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:105
+msgid "Specifying FFmpeg executables"
+msgstr "FFmpeg 実行ファイルの指定"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:107
+msgid ""
+"For various post-processing tasks, the ffmpeg and ffprobe executables are required.\n"
+"Here you can customize the paths to these executables."
+msgstr ""
+"さまざまな後処理タスクには、ffmpeg と ffprobe の実行ファイルが必要です。\n"
+"ここでは、これらの実行ファイルのパスをカスタマイズできます。"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:113 vidtuber/vt_dialogs/settings_vidtuber.py:125
+#, python-brace-format
+msgid "Enable a custom location to run {0}"
+msgstr "{0} を実行するカスタムの場所を有効にする"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:138
+msgid "FFmpeg"
+msgstr "FFmpeg"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:144
+msgid "Look and Feel (requires application restart)"
+msgstr "外観 (アプリケーションの再起動が必要)"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:149
+msgid "Icon themes"
+msgstr "アイコンテーマ"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:163
+msgid "At the top of window (default)"
+msgstr "ウィンドウの上部 (既定)"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:164
+msgid "At the bottom of window"
+msgstr "ウィンドウの下部"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:165
+msgid "At the right of window"
+msgstr "ウィンドウの右側"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:166
+msgid "At the left of window"
+msgstr "ウィンドウの左側"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:168
+msgid "Place the toolbar"
+msgstr "ツールバーの位置"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:177
+msgid "Toolbar's icons size:"
+msgstr "ツールバーのアイコンサイズ :"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:191
+msgid "Application Language (requires application restart)"
+msgstr "アプリケーションの言語 (アプリケーションの再起動が必要)"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:203
+msgid "Look and Language"
+msgstr "外観と言語"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:209
+msgid "Upon exiting the application"
+msgstr "アプリケーション終了時"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:214
+msgid "Always ask me to confirm"
+msgstr "常に確認する"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:216
+msgid "Clean the log files"
+msgstr "ログファイルを消去する"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:219
+msgid "Remove cached files"
+msgstr "キャッシュファイルを削除する"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:223
+msgid "On operations completion"
+msgstr "操作完了時"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:226
+msgid "These settings will remain active until the application is closed, If necessary, remember to reactivate them."
+msgstr "これらの設定は、アプリケーションを閉じるまで有効です。必要に応じて、再度有効にしてください。"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:231 vidtuber/vt_main/main_frame.py:270
+msgid "Exit the application"
+msgstr "アプリケーションを終了"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:234
+msgid "Shutdown the system"
+msgstr "システムをシャットダウン"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:238
+msgid "SUDO password:"
+msgstr "SUDO パスワード :"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:247
+msgid "Exit and Shutdown"
+msgstr "終了してシャットダウン"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:253
+msgid "Default application directories"
+msgstr "既定のアプリケーションディレクトリ"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:257
+msgid "Configuration directory"
+msgstr "設定ディレクトリ"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:270
+msgid "Cache directory"
+msgstr "キャッシュディレクトリ"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:282
+msgid "Log directory"
+msgstr "ログディレクトリ"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:296
+msgid "Advanced"
+msgstr "詳細設定"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:336
+msgid "Type sudo password here, only for Unix-like operating systems, not for MS Windows"
+msgstr "sudo パスワードをここに入力します。Unix 系 OS 専用で、MS Windows では使用しません"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:339
+msgid "Application Preferences"
+msgstr "アプリケーションの設定"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:479 vidtuber/vt_dialogs/settings_vidtuber.py:500 vidtuber/vt_dialogs/settings_vidtuber.py:531
+#: vidtuber/vt_dialogs/settings_vidtuber.py:552 vidtuber/vt_dialogs/settings_vidtuber.py:586 vidtuber/vt_dialogs/settings_vidtuber.py:617
+#: vidtuber/vt_dialogs/wizard_dlg.py:219 vidtuber/vt_dialogs/wizard_dlg.py:251 vidtuber/vt_dialogs/wizard_dlg.py:414
+#: vidtuber/vt_dialogs/wizard_dlg.py:530 vidtuber/vt_dialogs/wizard_dlg.py:557
+msgid "Execute permission is not granted for this file:"
+msgstr "このファイルに実行権限が付与されていません:"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:481 vidtuber/vt_dialogs/settings_vidtuber.py:502 vidtuber/vt_dialogs/settings_vidtuber.py:533
+#: vidtuber/vt_dialogs/settings_vidtuber.py:554 vidtuber/vt_dialogs/settings_vidtuber.py:588 vidtuber/vt_dialogs/settings_vidtuber.py:619
+#: vidtuber/vt_dialogs/wizard_dlg.py:221 vidtuber/vt_dialogs/wizard_dlg.py:253 vidtuber/vt_dialogs/wizard_dlg.py:416
+#: vidtuber/vt_dialogs/wizard_dlg.py:532 vidtuber/vt_dialogs/wizard_dlg.py:559 vidtuber/vt_main/main_frame.py:212
+#: vidtuber/vt_main/main_frame.py:235
+msgid "Vidtuber - Warning!"
+msgstr "Vidtuber - 警告!"
+
+#: vidtuber/vt_dialogs/settings_vidtuber.py:492 vidtuber/vt_dialogs/settings_vidtuber.py:544 vidtuber/vt_dialogs/settings_vidtuber.py:611
+#: vidtuber/vt_dialogs/wizard_dlg.py:213 vidtuber/vt_dialogs/wizard_dlg.py:522 vidtuber/vt_dialogs/wizard_dlg.py:548
+#, python-brace-format
+msgid "{} location"
+msgstr "{} の場所"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:65
+msgid "Workarounds"
+msgstr "回避策"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:68
+msgid "Don’t check SSL certificate"
+msgstr "SSL 証明書を確認しない"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:73
+msgid "Filename options"
+msgstr "ファイル名のオプション"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:76
+msgid "Include the ID in file names"
+msgstr "ファイル名に ID を含める"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:82
+msgid "Restrict file names to ASCII characters"
+msgstr "ファイル名を ASCII 文字に制限する"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:88
+msgid "Post-Process options"
+msgstr "後処理のオプション"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:91
+msgid "Embed thumbnail in audio file"
+msgstr "音声ファイルにサムネイルを埋め込む"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:96
+msgid "Add metadata to file"
+msgstr "ファイルにメタデータを追加する"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:101
+msgid "Overwrite all files and metadata"
+msgstr "すべてのファイルとメタデータを上書きする"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:106
+msgid "General"
+msgstr "全般"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:112
+msgid "Where do you prefer to save your downloads?"
+msgstr "ダウンロードの保存先をどこにしますか?"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:126
+msgid "Auto-create subdirectories when downloading playlists"
+msgstr "プレイリストのダウンロード時にサブディレクトリを自動作成する"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:131
+msgid "File Preferences"
+msgstr "ファイルの設定"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:137
+msgid "Choosing an external downloader"
+msgstr "外部ダウンローダーの選択"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:141
+#, python-brace-format
+msgid ""
+"In addition to the default `native` one, yt-dlp can use the following external downloaders:\n"
+"{}.\n"
+"Please note that using an external downloader the download status information may not be available."
+msgstr ""
+"既定の `native` に加えて、yt-dlp は次の外部ダウンローダーを使用できます :\n"
+"{}。\n"
+"外部ダウンローダーを使用すると、ダウンロードの状態情報が利用できない場合があります。"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:149
+msgid "External downloader executable path"
+msgstr "外部ダウンローダー実行ファイルのパス"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:157
+msgid "External downloader arguments"
+msgstr "外部ダウンローダーの引数"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:164
+msgid "External Downloader"
+msgstr "外部ダウンローダー"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:170
+msgid "Using a proxy server"
+msgstr "プロキシサーバーの使用"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:174
+#, python-brace-format
+msgid ""
+"Use the specified HTTP/HTTPS/SOCKS proxy. To enable SOCKS proxy, specify a proper\n"
+"scheme, e.g.\t{}\n"
+"Leave the text field blank for direct connection."
+msgstr ""
+"指定した HTTP/HTTPS/SOCKS プロキシを使用します。SOCKS プロキシを有効にするには、適切な\n"
+"スキームを指定します。例 :\t{}\n"
+"直接接続する場合は、テキストフィールドを空白のままにします。"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:181
+msgid "Proxy"
+msgstr "プロキシ"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:189
+msgid "Timeouts and Retries"
+msgstr "タイムアウトと再試行"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:192
+msgid ""
+"Settings for network timeout before failure, the maximum number of attempts to complete a download, and the maximum number of attempts for "
+"individual fragments (HLS/DASH)"
+msgstr "失敗するまでのネットワークタイムアウト、ダウンロードを完了するための最大試行回数、および個々のフラグメント(HLS/DASH)の最大試行回数の設定"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:200
+msgid "Timeout"
+msgstr "タイムアウト"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:207
+msgid ""
+"Sets the maximum wait time (in seconds) before yt-dlp considers a connection to be stalled and terminates it due to server inactivity. Default "
+"is 20 seconds."
+msgstr "サーバーの無応答により、yt-dlp が接続を停止したとみなして終了するまでの最大待機時間(秒)を設定します。既定は 20 秒です。"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:213
+msgid "Retries"
+msgstr "再試行"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:221
+msgid ""
+"Sets how many times to retry starting or resuming the download if the connection drops or the server returns a transient error. Default is 10 "
+"times; 0 means infinite."
+msgstr ""
+"接続が切断された場合やサーバーが一時的なエラーを返した場合に、ダウンロードの開始または再開を再試行する回数を設定します。既定は 10 回で、0 は無限"
+"を意味します。"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:227
+msgid "Fragment Retries"
+msgstr "フラグメントの再試行"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:235
+msgid ""
+"This value determines how many attempts to make for each individual fragment before giving up. This applies only when yt-dlp downloads using "
+"DASH, hlsnative, or ISM (formats that are split into fragments). Default is 10 time; 0 means infinite."
+msgstr ""
+"この値は、個々のフラグメントについて、あきらめるまでに試行する回数を決定します。これは yt-dlp が DASH、hlsnative、または ISM(フラグメントに分割"
+"された形式)を使用してダウンロードする場合にのみ適用されます。既定は 10 回で、0 は無限を意味します。"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:244
+msgid "Network"
+msgstr "ネットワーク"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:250
+msgid "Geo-restriction options"
+msgstr "地理的制限のオプション"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:253
+msgid "Use the following options to try bypassing geographic restriction."
+msgstr "次のオプションを使用して、地理的制限の回避を試みます。"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:260
+msgid "Geo verification proxy"
+msgstr "地理検証プロキシ"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:264
+msgid "URL of the proxy to use for IP address verification on geo-restricted sites."
+msgstr "地理的に制限されたサイトで IP アドレスの検証に使用するプロキシの URL。"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:269
+msgid "Geo bypass"
+msgstr "地理制限バイパス"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:273
+msgid "Bypass geographic restriction via faking X-Forwarded-For HTTP header. One of \"default\" (only when known to be useful), or \"never\""
+msgstr ""
+"X-Forwarded-For HTTP ヘッダーを偽装して地理的制限を回避します。\"default\"(有用であることが知られている場合のみ)または \"never\" のいずれかを指"
+"定します"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:280
+msgid "Geo bypass country"
+msgstr "地理制限バイパスの国"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:284
+msgid "Two-letter ISO 3166-2 country code that will be used for explicit geographic restriction bypassing via faking X-Forwarded-For HTTP header."
+msgstr "X-Forwarded-For HTTP ヘッダーを偽装した明示的な地理的制限の回避に使用される、2 文字の ISO 3166-2 国コード。"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:292
+msgid "Geo bypass ip block"
+msgstr "地理制限バイパスの IP ブロック"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:296
+msgid "IP range in CIDR notation that will be used similarly to geo_bypass_country"
+msgstr "geo_bypass_country と同様に使用される、CIDR 表記の IP 範囲"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:303
+msgid "Geo-Restriction"
+msgstr "地理的制限"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:308
+msgid "Authentication with login credentials"
+msgstr "ログイン資格情報による認証"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:311
+msgid ""
+"If you need to login with your credentials please note that login with password is not\n"
+"supported for some websites (e.g. YouTube, CloudFlare). In this case you can include a\n"
+"cookie file for authentication (see cookies tab)."
+msgstr ""
+"資格情報でログインする必要がある場合、一部のウェブサイト(YouTube、CloudFlare など)ではパスワードによるログインが\n"
+"サポートされていないことに注意してください。その場合は、認証用に Cookie ファイルを\n"
+"含めることができます(Cookie タブを参照)。"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:320
+msgid "Username"
+msgstr "ユーザー名"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:324
+msgid "Username for authentication purposes"
+msgstr "認証用のユーザー名"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:328
+msgid "Password"
+msgstr "パスワード"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:332
+msgid "Password for authentication purposes"
+msgstr "認証用のパスワード"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:337
+msgid "Video Password"
+msgstr "動画のパスワード"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:341
+msgid "Password for accessing a video"
+msgstr "動画にアクセスするためのパスワード"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:347
+msgid "Authentication"
+msgstr "認証"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:353
+msgid "Using cookies to gain access to websites"
+msgstr "Cookie を使用してウェブサイトにアクセスする"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:359
+#, python-brace-format
+msgid ""
+"Here you can pass your `Netscape HTTP Cookie File` in order to access websites that require authentication.\n"
+"If you don't know how to obtain this type of file, you can let the application try to extract it from your browser\n"
+"automatically. The currently supported browsers are:\n"
+"{0}.\n"
+"\n"
+"For more information please consult the documentation at the following link:"
+msgstr ""
+"認証が必要なウェブサイトにアクセスするために、`Netscape HTTP Cookie File` をここで指定できます。\n"
+"この種のファイルの入手方法がわからない場合は、アプリケーションにブラウザーから自動的に\n"
+"抽出させることもできます。現在サポートされているブラウザーは次のとおりです :\n"
+"{0}。\n"
+"\n"
+"詳細については、次のリンクのドキュメントを参照してください:"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:376
+msgid "Manage the cookie file manually"
+msgstr "Cookie ファイルを手動で管理する"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:380
+msgid "Cookie file"
+msgstr "Cookie ファイル"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:388
+msgid "File name from where cookies should be read and dumped to"
+msgstr "Cookie の読み取り元および書き出し先のファイル名"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:391
+msgid "Browse"
+msgstr "参照"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:394
+msgid "Extract cookies automatically from your browser"
+msgstr "ブラウザーから Cookie を自動的に抽出する"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:400
+msgid "Web Browser"
+msgstr "ウェブブラウザー"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:412
+msgid "Additional Parameters"
+msgstr "追加パラメーター"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:417
+msgid ""
+"If necessary, enter these parameters and provide them using the required prefixes:\n"
+"\n"
+"• +KEYRING (e.g., +gnomekeyring)\n"
+"• :PROFILE (e.g., :Default)\n"
+"• ::CONTAINER (Firefox only, e.g., ::Work)\n"
+"\n"
+"Example: +gnomekeyring:Default::Work"
+msgstr ""
+"必要に応じて、これらのパラメーターを入力し、必要なプレフィックスを付けて指定します :\n"
+"\n"
+"• +KEYRING(例 : +gnomekeyring)\n"
+"• :PROFILE(例 : :Default)\n"
+"• ::CONTAINER(Firefox のみ、例 : ::Work)\n"
+"\n"
+"例: +gnomekeyring:Default::Work"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:447
+msgid "Cookies"
+msgstr "Cookie"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:494
+msgid "User Options"
+msgstr "ユーザーオプション"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:528
+msgid "Do you want to remove the current cookie file from your system?"
+msgstr "現在の Cookie ファイルをシステムから削除しますか?"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:530 vidtuber/vt_dialogs/showlogs.py:172 vidtuber/vt_dialogs/wizard_dlg.py:259
+#: vidtuber/vt_dialogs/wizard_dlg.py:422
+msgid "Please confirm"
+msgstr "確認してください"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:572
+msgid "Locate your cookie file"
+msgstr "Cookie ファイルを指定"
+
+#: vidtuber/vt_dialogs/settings_ytdlp.py:588 vidtuber/vt_main/main_frame.py:451
+msgid "Choose Destination"
+msgstr "保存先を選択"
+
+#: vidtuber/vt_dialogs/showlogs.py:77
+msgid "Log file list"
+msgstr "ログファイル一覧"
+
+#: vidtuber/vt_dialogs/showlogs.py:79 vidtuber/vt_dialogs/showlogs.py:113
+msgid "Log messages"
+msgstr "ログメッセージ"
+
+#: vidtuber/vt_dialogs/showlogs.py:102
+msgid "Refresh log messages"
+msgstr "ログメッセージを更新"
+
+#: vidtuber/vt_dialogs/showlogs.py:104
+msgid "Clear log messages"
+msgstr "ログメッセージを消去"
+
+#: vidtuber/vt_dialogs/showlogs.py:164
+msgid "Select a log file"
+msgstr "ログファイルを選択"
+
+#: vidtuber/vt_dialogs/showlogs.py:171
+msgid "Are you sure you want to clear the selected log file?"
+msgstr "選択したログファイルを消去してもよろしいですか?"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:42
+msgid "English"
+msgstr "英語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:43
+msgid "French"
+msgstr "フランス語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:44
+msgid "German"
+msgstr "ドイツ語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:45
+msgid "Greek"
+msgstr "ギリシャ語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:46
+msgid "Hebrew"
+msgstr "ヘブライ語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:47
+msgid "Italian"
+msgstr "イタリア語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:48
+msgid "Dutch"
+msgstr "オランダ語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:49
+msgid "Polish"
+msgstr "ポーランド語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:50
+msgid "Portuguese"
+msgstr "ポルトガル語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:51
+msgid "Russian"
+msgstr "ロシア語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:52
+msgid "Spanish"
+msgstr "スペイン語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:53
+msgid "Swedish"
+msgstr "スウェーデン語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:54
+msgid "Turkish"
+msgstr "トルコ語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:55
+msgid "Albanian"
+msgstr "アルバニア語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:56
+msgid "Chinese"
+msgstr "中国語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:57
+msgid "Japanese"
+msgstr "日本語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:70
+msgid "Subtitles"
+msgstr "字幕"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:74
+msgid "None"
+msgstr "なし"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:75
+msgid "All available subtitles"
+msgstr "利用可能なすべての字幕"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:76
+msgid "Select by default language"
+msgstr "既定の言語で選択"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:77
+msgid "Custom language subtitles"
+msgstr "カスタム言語の字幕"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:94
+msgid "Custom language"
+msgstr "カスタム言語"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:110
+msgid "Subtitle options"
+msgstr "字幕のオプション"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:114
+msgid "Include automatically generated subtitle (YouTube only)"
+msgstr "自動生成された字幕を含める(YouTube のみ)"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:117
+msgid "Embed subtitles into video file"
+msgstr "字幕を動画ファイルに埋め込む"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:120
+msgid "Download subtitles only (do not include audio and video)"
+msgstr "字幕のみダウンロードする(音声と動画は含めない)"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:137 vidtuber/vt_panels/downloader_gui.py:238
+msgid "Subtitles Editor"
+msgstr "字幕エディタ"
+
+#: vidtuber/vt_dialogs/subtitles_editor.py:248
+msgid ""
+"Write in the text field on the side, one or more language codes of the\n"
+"subtitles to download separated by commas, e.g. \"en, ja, ar\" for English,\n"
+"Japanese and Arabic respectively.\n"
+"\n"
+"You can use regex (regular expression), e.g. \"en.*, ja, ar.*\" where the\n"
+"asterisk preceded by the dot will allow you to download everything\n"
+"related to the subtitles of a certain language.\n"
+"\n"
+"You can prefix the language code with a \"-\" to exclude it from the\n"
+"requested languages, e.g. \"all, -it.*, -nl.*\", -fr.*\" will download all\n"
+"subtitles except those in Italian, Dutch and French."
+msgstr ""
+"横のテキストフィールドに、ダウンロードする字幕の言語コードを\n"
+"カンマで区切って 1 つ以上入力します。例 : \"en, ja, ar\" は英語、\n"
+"日本語、アラビア語を表します。\n"
+"\n"
+"正規表現を使用できます。例 : \"en.*, ja, ar.*\" のようにドットに続けて\n"
+"アスタリスクを指定すると、特定の言語の字幕に関連するものをすべて\n"
+"ダウンロードできます。\n"
+"\n"
+"言語コードの前に \"-\" を付けると、要求した言語から除外できます。\n"
+"例 : \"all, -it.*, -nl.*\", -fr.*\" は、イタリア語、オランダ語、フランス語を除く\n"
+"すべての字幕をダウンロードします。"
+
+#: vidtuber/vt_dialogs/widget_utils.py:120 vidtuber/vt_main/main_frame.py:673
+msgid "Stop"
+msgstr "停止"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:61
+msgid "Please take a moment to set up the application"
+msgstr "少し時間をとってアプリケーションを設定してください"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:62
+msgid "Click the \"Next\" button to get started"
+msgstr "開始するには \"次へ\" ボタンをクリックしてください"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:77
+msgid "Welcome to the Vidtuber Wizard!"
+msgstr "Vidtuber ウィザードへようこそ!"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:126
+#, python-brace-format
+msgid "Specifying {0} executable\n"
+msgstr "{0} 実行ファイルの指定\n"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:128 vidtuber/vt_dialogs/wizard_dlg.py:293
+#, python-brace-format
+msgid ""
+"If you have already installed {0} on your operating system,\n"
+"click the «Auto-detection» button."
+msgstr ""
+"すでにオペレーティングシステムに {0} をインストールしている場合は、\n"
+"«自動検出» ボタンをクリックしてください。"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:131 vidtuber/vt_dialogs/wizard_dlg.py:296
+#, python-brace-format
+msgid ""
+"If you want to use a version of {0} located on your filesystem\n"
+"but not installed on your operating system, click the «Locate» button."
+msgstr ""
+"オペレーティングシステムにインストールされていないが、ファイルシステム上にある {0} のバージョンを\n"
+"使用する場合は、«場所を指定» ボタンをクリックしてください。"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:158 vidtuber/vt_dialogs/wizard_dlg.py:327
+msgid "Auto-detection"
+msgstr "自動検出"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:160 vidtuber/vt_dialogs/wizard_dlg.py:329
+msgid "Locate"
+msgstr "場所を指定"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:244 vidtuber/vt_dialogs/wizard_dlg.py:400
+#, python-brace-format
+msgid "'{}' is not installed on your computer. Install it or indicate another location by clicking the 'Locate' button."
+msgstr "'{}' はコンピューターにインストールされていません。インストールするか、'場所を指定' ボタンをクリックして別の場所を指定してください。"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:257
+#, python-brace-format
+msgid ""
+"Vidtuber already seems to include {}.\n"
+"\n"
+"Do you want to use that?"
+msgstr ""
+"Vidtuber には、すでに {} が含まれているようです。\n"
+"\n"
+"それを使用しますか?"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:288
+msgid "Specifying FFmpeg executables\n"
+msgstr "FFmpeg 実行ファイルの指定\n"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:290
+#, python-brace-format
+msgid "For various post-processing tasks, the {0} and {1} executables are required."
+msgstr "さまざまな後処理タスクには、{0} と {1} の実行ファイルが必要です。"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:379
+msgid "Click the \"Next\" button"
+msgstr "\"次へ\" ボタンをクリックしてください"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:420
+msgid ""
+"Vidtuber already seems to include FFmpeg.\n"
+"\n"
+"Do you want to use that?"
+msgstr ""
+"Vidtuber には、すでに FFmpeg が含まれているようです。\n"
+"\n"
+"それを使用しますか?"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:445
+msgid "Locating FFmpeg executables\n"
+msgstr "FFmpeg 実行ファイルの場所の指定\n"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:447
+msgid ""
+"\"ffmpeg\" and \"ffprobe\" are required. Complete all\n"
+"the text boxes below by clicking on the respective buttons."
+msgstr ""
+"\"ffmpeg\" と \"ffprobe\" が必要です。それぞれのボタンをクリックして、\n"
+"以下のテキストボックスをすべて入力してください。"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:588
+msgid "Wizard completed successfully!\n"
+msgstr "ウィザードが正常に完了しました!\n"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:589
+msgid "Remember that you can always change these settings later, through the Preferences dialog."
+msgstr "これらの設定は、後で設定ダイアログからいつでも変更できます。"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:591
+msgid "Thank You!"
+msgstr "ありがとうございました!"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:592
+msgid "To exit click the \"Finish\" button"
+msgstr "終了するには \"完了\" ボタンをクリックしてください"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:680
+msgid "< Previous"
+msgstr "< 戻る"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:683 vidtuber/vt_dialogs/wizard_dlg.py:773
+msgid "Next >"
+msgstr "次へ >"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:688
+msgid "Vidtuber Wizard"
+msgstr "Vidtuber ウィザード"
+
+#: vidtuber/vt_dialogs/wizard_dlg.py:715 vidtuber/vt_dialogs/wizard_dlg.py:743 vidtuber/vt_dialogs/wizard_dlg.py:748
+msgid "Finish"
+msgstr "完了"
+
+#: vidtuber/vt_io/checkup.py:43
+#, python-brace-format
+msgid ""
+"Output folder does not exist:\n"
+"\n"
+"\"{}\"\n"
+msgstr ""
+"出力フォルダーが存在しません :\n"
+"\n"
+"\"{}\"\n"
+
+#: vidtuber/vt_io/checkup.py:44 vidtuber/vt_io/io_tools.py:153 vidtuber/vt_panels/downloader_gui.py:674 vidtuber/vt_panels/textdrop.py:147
+msgid "Vidtuber - Error!"
+msgstr "Vidtuber - エラー!"
+
+#: vidtuber/vt_io/io_tools.py:94
+msgid "Vidtuber - Loading..."
+msgstr "Vidtuber - 読み込み中..."
+
+#: vidtuber/vt_io/io_tools.py:95
+msgid ""
+"Wait....\n"
+"Retrieving required data."
+msgstr ""
+"お待ちください....\n"
+"必要なデータを取得しています。"
+
+#: vidtuber/vt_main/main_frame.py:87 vidtuber/vt_main/main_frame.py:737
+msgid "Vidtuber - List of URLs"
+msgstr "Vidtuber - URL の一覧"
+
+#: vidtuber/vt_main/main_frame.py:103 vidtuber/vt_main/main_frame.py:736 vidtuber/vt_panels/downloader_gui.py:382
+#: vidtuber/vt_panels/textdrop.py:369
+msgid "Ready"
+msgstr "準備完了"
+
+#: vidtuber/vt_main/main_frame.py:209 vidtuber/vt_main/main_frame.py:232
+msgid "There are still active windows with running processes, make sure you finish your work before exit."
+msgstr "実行中のプロセスがあるウィンドウがまだ開いています。終了する前に作業を完了させてください。"
+
+#: vidtuber/vt_main/main_frame.py:216
+msgid "Are you sure you want to exit the application?"
+msgstr "アプリケーションを終了してもよろしいですか?"
+
+#: vidtuber/vt_main/main_frame.py:218
+msgid "Exit"
+msgstr "終了"
+
+#: vidtuber/vt_main/main_frame.py:265
+msgid "Open destination folder of downloads\tCtrl+D"
+msgstr "ダウンロード先フォルダーを開く\tCtrl+D"
+
+#: vidtuber/vt_main/main_frame.py:269
+msgid "Exit\tCtrl+Q"
+msgstr "終了\tCtrl+Q"
+
+#: vidtuber/vt_main/main_frame.py:271
+msgid "File"
+msgstr "ファイル"
+
+#: vidtuber/vt_main/main_frame.py:275 vidtuber/vt_panels/textdrop.py:315 vidtuber/vt_panels/textdrop.py:342
+msgid "Paste\tCtrl+V"
+msgstr "貼り付け\tCtrl+V"
+
+#: vidtuber/vt_main/main_frame.py:276
+msgid "Paste the copied URLs from clipboard"
+msgstr "コピーした URL をクリップボードから貼り付けます"
+
+#: vidtuber/vt_main/main_frame.py:278 vidtuber/vt_panels/textdrop.py:316 vidtuber/vt_panels/textdrop.py:345
+msgid "Remove selected URL\tDEL"
+msgstr "選択した URL を削除\tDEL"
+
+#: vidtuber/vt_main/main_frame.py:279
+msgid "Remove the selected URL from the list"
+msgstr "選択した URL をリストから削除します"
+
+#: vidtuber/vt_main/main_frame.py:282 vidtuber/vt_panels/textdrop.py:317 vidtuber/vt_panels/textdrop.py:348
+msgid "Clear list\tShift+DEL"
+msgstr "リストを消去\tShift+DEL"
+
+#: vidtuber/vt_main/main_frame.py:283
+msgid "Clear the URL list"
+msgstr "URL リストを消去します"
+
+#: vidtuber/vt_main/main_frame.py:288
+msgid "Preferences\tCtrl+P"
+msgstr "設定\tCtrl+P"
+
+#: vidtuber/vt_main/main_frame.py:289
+msgid "Main application preferences"
+msgstr "アプリケーションの主な設定"
+
+#: vidtuber/vt_main/main_frame.py:290
+msgid "Edit"
+msgstr "編集"
+
+#: vidtuber/vt_main/main_frame.py:294
+msgid "Work notes\tCtrl+N"
+msgstr "作業メモ\tCtrl+N"
+
+#: vidtuber/vt_main/main_frame.py:295
+msgid "Read and write useful notes and reminders."
+msgstr "便利なメモやリマインダーを読み書きします。"
+
+#: vidtuber/vt_main/main_frame.py:297
+msgid "Tools"
+msgstr "ツール"
+
+#: vidtuber/vt_main/main_frame.py:301
+msgid "About yt-dlp"
+msgstr "yt-dlp について"
+
+#: vidtuber/vt_main/main_frame.py:302
+msgid "Shows useful information about yt-dlp"
+msgstr "yt-dlp に関する有用な情報を表示します"
+
+#: vidtuber/vt_main/main_frame.py:304
+msgid "View"
+msgstr "表示"
+
+#: vidtuber/vt_main/main_frame.py:307
+msgid "User guide"
+msgstr "ユーザーガイド"
+
+#: vidtuber/vt_main/main_frame.py:311
+msgid "System information"
+msgstr "システム情報"
+
+#: vidtuber/vt_main/main_frame.py:312
+msgid "Get generic information about the installed system."
+msgstr "インストールされているシステムに関する一般的な情報を取得します。"
+
+#: vidtuber/vt_main/main_frame.py:315
+msgid "Show log files\tCtrl+L"
+msgstr "ログファイルを表示\tCtrl+L"
+
+#: vidtuber/vt_main/main_frame.py:316
+msgid "Viewing log messages"
+msgstr "ログメッセージの表示"
+
+#: vidtuber/vt_main/main_frame.py:319
+msgid "Issue tracker"
+msgstr "課題トラッカー"
+
+#: vidtuber/vt_main/main_frame.py:323
+msgid "Contribute to the project"
+msgstr "プロジェクトに貢献する"
+
+#: vidtuber/vt_main/main_frame.py:326
+msgid "Sponsor this project"
+msgstr "このプロジェクトを支援"
+
+#: vidtuber/vt_main/main_frame.py:327
+msgid "Become a developer supporter"
+msgstr "開発者のサポーターになる"
+
+#: vidtuber/vt_main/main_frame.py:328
+msgid "Donate now ❤️"
+msgstr "今すぐ寄付 ❤️"
+
+#: vidtuber/vt_main/main_frame.py:329
+msgid "Donate to the Vidtuber project"
+msgstr "Vidtuber プロジェクトに寄付します"
+
+#: vidtuber/vt_main/main_frame.py:333
+msgid "Other projects by the developer"
+msgstr "開発者のその他のプロジェクト"
+
+#: vidtuber/vt_main/main_frame.py:350
+msgid "About Vidtuber"
+msgstr "Vidtuber について"
+
+#: vidtuber/vt_main/main_frame.py:351
+msgid "Check latest version"
+msgstr "最新バージョンを確認"
+
+#: vidtuber/vt_main/main_frame.py:352
+msgid "Check and download the latest version of the application"
+msgstr "アプリケーションの最新バージョンを確認してダウンロードします"
+
+#: vidtuber/vt_main/main_frame.py:354
+msgid "Help"
+msgstr "ヘルプ"
+
+#: vidtuber/vt_main/main_frame.py:440
+#, python-brace-format
+msgid ""
+"- Executable version currently used: {0}\n"
+"Latest version available on github.com: {1}\n"
+"{2}"
+msgstr ""
+"- 現在使用中の実行ファイルのバージョン: {0}\n"
+"github.com で利用可能な最新バージョン : {1}\n"
+"{2}"
+
+#: vidtuber/vt_main/main_frame.py:443
+msgid "Vidtuber - About «yt-dlp»"
+msgstr "Vidtuber - «yt-dlp» について"
+
+#: vidtuber/vt_main/main_frame.py:473
+msgid "Some changes require restarting the application."
+msgstr "一部の変更を反映するには、アプリケーションの再起動が必要です。"
+
+#: vidtuber/vt_main/main_frame.py:478
+#, python-brace-format
+msgid ""
+"{0}\n"
+"\n"
+"Do you want to restart the application now?"
+msgstr ""
+"{0}\n"
+"\n"
+"今すぐアプリケーションを再起動しますか?"
+
+#: vidtuber/vt_main/main_frame.py:480
+msgid "Restart Vidtuber?"
+msgstr "Vidtuber を再起動しますか?"
+
+#: vidtuber/vt_main/main_frame.py:600
+#, python-brace-format
+msgid "A new release is available - v.{0}\n"
+msgstr "新しいリリースが利用可能です - v.{0}\n"
+
+#: vidtuber/vt_main/main_frame.py:603
+msgid "You are using a development version that has not yet been released!\n"
+msgstr "まだリリースされていない開発版を使用しています!\n"
+
+#: vidtuber/vt_main/main_frame.py:606
+msgid "Congratulation! You are already using the latest version.\n"
+msgstr "おめでとうございます! すでに最新バージョンを使用しています。\n"
+
+#: vidtuber/vt_main/main_frame.py:655
+msgid "Go to the previous panel"
+msgstr "前のパネルに戻る"
+
+#: vidtuber/vt_main/main_frame.py:656
+msgid "Back"
+msgstr "戻る"
+
+#: vidtuber/vt_main/main_frame.py:660
+msgid "Go to the next panel"
+msgstr "次のパネルに進む"
+
+#: vidtuber/vt_main/main_frame.py:661
+msgid "Next"
+msgstr "次へ"
+
+#: vidtuber/vt_main/main_frame.py:665
+msgid "User Options and other download settings"
+msgstr "ユーザーオプションとその他のダウンロード設定"
+
+#: vidtuber/vt_main/main_frame.py:666
+msgid "Options"
+msgstr "オプション"
+
+#: vidtuber/vt_main/main_frame.py:668 vidtuber/vt_main/main_frame.py:669
+msgid "Download"
+msgstr "ダウンロード"
+
+#: vidtuber/vt_main/main_frame.py:672
+msgid "Stop Downloading"
+msgstr "ダウンロードを停止"
+
+#: vidtuber/vt_main/main_frame.py:745
+msgid "Vidtuber - Download Settings"
+msgstr "Vidtuber - ダウンロード設定"
+
+#: vidtuber/vt_main/main_frame.py:762
+msgid "Viewing last log"
+msgstr "最新のログを表示"
+
+#: vidtuber/vt_main/main_frame.py:774
+msgid "Vidtuber - Downloader Message Monitoring"
+msgstr "Vidtuber - ダウンローダーのメッセージ監視"
+
+#: vidtuber/vt_main/main_frame.py:848
+#, python-brace-format
+msgid "The system will turn off in {0} seconds"
+msgstr "{0} 秒後にシステムをシャットダウンします"
+
+#: vidtuber/vt_main/main_frame.py:849
+msgid "Vidtuber - Shutdown!"
+msgstr "Vidtuber - シャットダウン!"
+
+#: vidtuber/vt_main/main_frame.py:862
+msgid "Error while shutting down. Please see file log for details."
+msgstr "シャットダウン中にエラーが発生しました。詳細はログファイルを参照してください。"
+
+#: vidtuber/vt_main/main_frame.py:875
+#, python-brace-format
+msgid "Exiting the application in {0} seconds"
+msgstr "{0} 秒後にアプリケーションを終了します"
+
+#: vidtuber/vt_main/main_frame.py:876
+msgid "Vidtuber - Exiting!"
+msgstr "Vidtuber - 終了中!"
+
+#: vidtuber/vt_panels/downloader_gui.py:190
+msgid "Best quality video"
+msgstr "最高画質の動画"
+
+#: vidtuber/vt_panels/downloader_gui.py:191
+msgid "Worst quality video"
+msgstr "最低画質の動画"
+
+#: vidtuber/vt_panels/downloader_gui.py:193
+msgid "Best available quality"
+msgstr "利用可能な最高画質"
+
+#: vidtuber/vt_panels/downloader_gui.py:194
+msgid "Format 18 (youtube.com only)"
+msgstr "フォーマット 18(youtube.com のみ)"
+
+#: vidtuber/vt_panels/downloader_gui.py:195
+msgid "Worst available quality"
+msgstr "利用可能な最低画質"
+
+#: vidtuber/vt_panels/downloader_gui.py:198
+msgid "Best quality audio"
+msgstr "最高音質の音声"
+
+#: vidtuber/vt_panels/downloader_gui.py:199
+msgid "Worst quality audio"
+msgstr "最低音質の音声"
+
+#: vidtuber/vt_panels/downloader_gui.py:200
+msgid "Combined Videos"
+msgstr "結合された動画"
+
+#: vidtuber/vt_panels/downloader_gui.py:201
+msgid "Videos by Resolution"
+msgstr "解像度別の動画"
+
+#: vidtuber/vt_panels/downloader_gui.py:202
+msgid "Split Audio and Video"
+msgstr "音声と動画を分離"
+
+#: vidtuber/vt_panels/downloader_gui.py:203
+msgid "Audio Only"
+msgstr "音声のみ"
+
+#: vidtuber/vt_panels/downloader_gui.py:204
+msgid "Format Codes"
+msgstr "フォーマットコード"
+
+#: vidtuber/vt_panels/downloader_gui.py:228
+msgid "Download Mode:"
+msgstr "ダウンロードモード :"
+
+#: vidtuber/vt_panels/downloader_gui.py:245
+msgid "Quality settings"
+msgstr "品質設定"
+
+#: vidtuber/vt_panels/downloader_gui.py:258
+msgid "Video format:"
+msgstr "動画フォーマット :"
+
+#: vidtuber/vt_panels/downloader_gui.py:278
+msgid "Audio format:"
+msgstr "音声フォーマット :"
+
+#: vidtuber/vt_panels/downloader_gui.py:360
+msgid ""
+"Unable to get format codes for playlists, channels and/or multiple videos.\n"
+"Please list only individual video URLs or choose another download mode."
+msgstr ""
+"プレイリスト、チャンネル、または複数の動画のフォーマットコードは取得できません。\n"
+"個別の動画 URL のみを指定するか、別のダウンロードモードを選択してください。"
+
+#: vidtuber/vt_panels/downloader_gui.py:365
+msgid "Unsupported"
+msgstr "サポートされていません"
+
+#: vidtuber/vt_panels/downloader_gui.py:635
+msgid "Click the Reload Format Codes button."
+msgstr "フォーマットコードの再読み込みボタンをクリックしてください。"
+
+#: vidtuber/vt_panels/downloader_gui.py:636
+msgid "Format Code List Missing"
+msgstr "フォーマットコードの一覧がありません"
+
+#: vidtuber/vt_panels/downloader_gui.py:643
+msgid "At least one \"Format Code\" must be checked for each URL selected in green."
+msgstr "緑色で選択した各 URL について、\"フォーマットコード\" を少なくとも 1 つチェックする必要があります。"
+
+#: vidtuber/vt_panels/downloader_gui.py:645
+msgid "Incomplete Format Code Selection"
+msgstr "フォーマットコードの選択が不完全です"
+
+#: vidtuber/vt_panels/downloader_gui.py:671 vidtuber/vt_panels/textdrop.py:144
+msgid "Missing «yt-dlp» executable. Please check the execution permissions and be sure to make the correct settings in the preferences dialog."
+msgstr "«yt-dlp» 実行ファイルが見つかりません。実行権限を確認し、設定ダイアログで正しく設定していることを確認してください。"
+
+#: vidtuber/vt_panels/downloader_gui.py:687
+msgid ""
+"Changes have been made to the command arguments.\n"
+"\n"
+"Are you sure you want to apply them?"
+msgstr ""
+"コマンド引数が変更されています。\n"
+"\n"
+"適用してもよろしいですか?"
+
+#: vidtuber/vt_panels/downloader_gui.py:689
+msgid "Apply changes?"
+msgstr "変更を適用しますか?"
+
+#: vidtuber/vt_panels/formatcode_id.py:66
+msgid "Format Code Properties"
+msgstr "フォーマットコードのプロパティ"
+
+#: vidtuber/vt_panels/formatcode_id.py:72
+msgid "Merge files into one file"
+msgstr "ファイルを 1 つに結合する"
+
+#: vidtuber/vt_panels/formatcode_id.py:76
+msgid "Download only the best selected qualities"
+msgstr "選択した最高品質のみをダウンロードする"
+
+#: vidtuber/vt_panels/formatcode_id.py:80
+msgid "Load"
+msgstr "読み込み"
+
+#: vidtuber/vt_panels/formatcode_id.py:83
+msgid "Reload format codes if needed"
+msgstr "必要に応じてフォーマットコードを再読み込みします"
+
+#: vidtuber/vt_panels/formatcode_id.py:91
+msgid "Extension"
+msgstr "拡張子"
+
+#: vidtuber/vt_panels/formatcode_id.py:92
+msgid "Resolution"
+msgstr "解像度"
+
+#: vidtuber/vt_panels/formatcode_id.py:92
+msgid "Video Codec"
+msgstr "ビデオコーデック"
+
+#: vidtuber/vt_panels/formatcode_id.py:93
+msgid "Audio Codec"
+msgstr "オーディオコーデック"
+
+#: vidtuber/vt_panels/formatcode_id.py:93
+msgid "Language"
+msgstr "言語"
+
+#: vidtuber/vt_panels/formatcode_id.py:93
+msgid "Size"
+msgstr "サイズ"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:45
+msgid "[Vidtuber]: SUCCESS !"
+msgstr "[Vidtuber]: 成功!"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:46
+msgid "[Vidtuber]: FAILED !"
+msgstr "[Vidtuber]: 失敗!"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:47
+msgid "Sorry, all task failed !"
+msgstr "申し訳ありません。すべてのタスクが失敗しました!"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:48
+msgid "The process was stopped due to a fatal error."
+msgstr "致命的なエラーのため、プロセスが停止されました。"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:49
+msgid "Interrupted Process !"
+msgstr "プロセスが中断されました!"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:50
+msgid "Successfully completed !"
+msgstr "正常に完了しました!"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:51
+msgid "Not everything was successful."
+msgstr "すべてが成功したわけではありません。"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:78
+msgid "Download Status"
+msgstr "ダウンロードの状態"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:85
+msgid "Current Log"
+msgstr "現在のログ"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:211
+msgid "Fatal Error !"
+msgstr "致命的なエラー!"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:220
+msgid "Get your files at the destination you specified"
+msgstr "指定した保存先でファイルを取得してください"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:228 vidtuber/vt_panels/long_task_ytdlp.py:235
+msgid "Check the current output or read the related log file for more information."
+msgstr "詳細については、現在の出力を確認するか、関連するログファイルを参照してください。"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:240
+msgid "...Finished"
+msgstr "...完了"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:254
+msgid "Please wait... interruption in progress"
+msgstr "お待ちください... 中断しています"
+
+#: vidtuber/vt_panels/long_task_ytdlp.py:268
+msgid "Done"
+msgstr "完了"
+
+#: vidtuber/vt_panels/textdrop.py:129
+msgid "Url"
+msgstr "URL"
+
+#: vidtuber/vt_panels/textdrop.py:129
+msgid "Duration"
+msgstr "再生時間"
+
+#: vidtuber/vt_panels/textdrop.py:130
+msgid "Domain"
+msgstr "ドメイン"
+
+#: vidtuber/vt_panels/textdrop.py:190
+msgid ""
+"Errors occurred while retrieving the requested data.\n"
+"See the related log file for more details."
+msgstr ""
+"要求されたデータの取得中にエラーが発生しました。\n"
+"詳細については、関連するログファイルを参照してください。"
+
+#: vidtuber/vt_panels/textdrop.py:242
+msgid "Drag or paste URLs here"
+msgstr "URL をここにドラッグするか貼り付けてください"
+
+#: vidtuber/vt_panels/textdrop.py:252
+msgid "Save to:"
+msgstr "保存先 :"
+
+#: vidtuber/vt_panels/textdrop.py:276
+msgid "Set a new destination folder for downloads"
+msgstr "ダウンロードの新しい保存先フォルダーを設定します"
+
+#: vidtuber/vt_panels/textdrop.py:278
+msgid "Destination folder of downloads"
+msgstr "ダウンロード先フォルダー"
