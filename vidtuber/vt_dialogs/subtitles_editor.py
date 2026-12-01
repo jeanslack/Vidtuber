@@ -24,7 +24,9 @@ This file is part of Vidtuber.
    You should have received a copy of the GNU General Public License
    along with Vidtuber.  If not, see <http://www.gnu.org/licenses/>.
 """
+
 import wx
+
 from vidtuber.vt_dialogs.widget_utils import NormalTransientPopup
 
 
@@ -35,65 +37,70 @@ class SubtitleEditor(wx.Dialog):
     for how to use this class.
 
     """
-    LGREEN = '#52ee7d'
-    BLACK = '#1f1f1f'
+
+    LGREEN = "#52ee7d"
+    BLACK = "#1f1f1f"
     get = wx.GetApp()  # get data from bootstrap
-    APPICON = get.iconset['vidtuber']
-    SUBS_LANG = {
-       "en": _("English"),
-       "fr": _("French"),
-       "de": _("German"),
-       "el": _("Greek"),
-       "he": _("Hebrew"),
-       "it": _("Italian"),
-       "nl": _("Dutch"),
-       "pl": _("Polish"),
-       "pt": _("Portuguese"),
-       "ru": _("Russian"),
-       "es": _("Spanish"),
-       "sv": _("Swedish"),
-       "tr": _("Turkish"),
-       "sq": _("Albanian"),
-       "zh": _("Chinese"),
-       "ja": _("Japanese"),
-    }
+    APPICON = get.iconset["vidtuber"]
 
     def __init__(self, parent, data):
         """
         NOTE Use 'parent, -1' param. to make parent, use 'None' otherwise
 
         """
+        self.SUBS_LANG = {
+            "en": _("English"),
+            "fr": _("French"),
+            "de": _("German"),
+            "el": _("Greek"),
+            "he": _("Hebrew"),
+            "it": _("Italian"),
+            "nl": _("Dutch"),
+            "pl": _("Polish"),
+            "pt": _("Portuguese"),
+            "ru": _("Russian"),
+            "es": _("Spanish"),
+            "sv": _("Swedish"),
+            "tr": _("Turkish"),
+            "sq": _("Albanian"),
+            "zh": _("Chinese"),
+            "ja": _("Japanese"),
+        }
         self.data = data
 
         wx.Dialog.__init__(self, parent, -1, style=wx.DEFAULT_DIALOG_STYLE)
 
         # ------ Add widget controls
         sizbase = wx.BoxSizer(wx.VERTICAL)
-        labtstr1 = _('Subtitles')
+        labtstr1 = _("Subtitles")
         lab = wx.StaticText(self, label=labtstr1)
         sizbase.Add(lab, 0, wx.LEFT, 5)
         lab.SetLabelMarkup(f"<b>{labtstr1}</b>")
-        choicelang = (_("None"),
-                      _("All available subtitles"),
-                      _("Select by default language"),
-                      _('Custom language subtitles'),
-                      )
-        self.cmbx_langs = wx.ComboBox(self, wx.ID_ANY,
-                                      choices=choicelang,
-                                      size=(-1, -1),
-                                      style=wx.CB_DROPDOWN
-                                      | wx.CB_READONLY,
-                                      )
+        choicelang = (
+            _("None"),
+            _("All available subtitles"),
+            _("Select by default language"),
+            _("Custom language subtitles"),
+        )
+        self.cmbx_langs = wx.ComboBox(
+            self,
+            wx.ID_ANY,
+            choices=choicelang,
+            size=(-1, -1),
+            style=wx.CB_DROPDOWN | wx.CB_READONLY,
+        )
         sizbase.Add(self.cmbx_langs, 0, wx.ALL | wx.EXPAND, 5)
-        choice = list(SubtitleEditor.SUBS_LANG.values())
-        self.listblang = wx.ListBox(self, wx.ID_ANY,
-                                    choices=choice,
-                                    style=0,
-                                    name='ListBox',
-                                    )
+        choice = list(self.SUBS_LANG.values())
+        self.listblang = wx.ListBox(
+            self,
+            wx.ID_ANY,
+            choices=choice,
+            style=0,
+            name="ListBox",
+        )
         sizbase.Add(self.listblang, 1, wx.ALL | wx.EXPAND, 5)
         sizbase.Add(10, 10)
-        labtstr2 = _('Custom language')
+        labtstr2 = _("Custom language")
         self.lab1 = wx.StaticText(self, label=labtstr2)
         sizbase.Add(self.lab1, 0, wx.LEFT, 5)
         self.lab1.SetLabelMarkup(f"<b>{labtstr2}</b>")
@@ -101,25 +108,26 @@ class SubtitleEditor(wx.Dialog):
         sizbase.Add(sizcustsub, 0, wx.ALL | wx.EXPAND, 5)
         self.btn_help = wx.Button(self, wx.ID_ANY, _("Read me"), size=(-1, -1))
         sizcustsub.Add(self.btn_help, 0)
-        self.addlangs = wx.TextCtrl(self,
-                                    wx.ID_ANY,
-                                    value=(""),
-                                    size=(-1, -1),
-                                    name="custom_subs",
-                                    )
+        self.addlangs = wx.TextCtrl(
+            self,
+            wx.ID_ANY,
+            value=(""),
+            size=(-1, -1),
+            name="custom_subs",
+        )
         sizcustsub.Add(self.addlangs, 1, wx.LEFT | wx.EXPAND, 5)
         sizbase.Add(10, 10)
-        labtstr3 = _('Subtitle options')
+        labtstr3 = _("Subtitle options")
         self.lab3 = wx.StaticText(self, label=labtstr3)
         sizbase.Add(self.lab3, 0, wx.LEFT, 5)
         self.lab3.SetLabelMarkup(f"<b>{labtstr3}</b>")
-        txt = _('Include automatically generated subtitle (YouTube only)')
+        txt = _("Include automatically generated subtitle (YouTube only)")
         self.ckbx_autogen = wx.CheckBox(self, wx.ID_ANY, txt)
         sizbase.Add(self.ckbx_autogen, 0, wx.ALL, 5)
-        txt = _('Embed subtitles into video file')
+        txt = _("Embed subtitles into video file")
         self.ckbx_embed = wx.CheckBox(self, wx.ID_ANY, txt)
         sizbase.Add(self.ckbx_embed, 0, wx.ALL, 5)
-        txt = _('Download subtitles only (do not include audio and video)')
+        txt = _("Download subtitles only (do not include audio and video)")
         self.ckbx_skip_dl = wx.CheckBox(self, wx.ID_ANY, txt)
         sizbase.Add(self.ckbx_skip_dl, 0, wx.ALL, 5)
 
@@ -133,10 +141,11 @@ class SubtitleEditor(wx.Dialog):
 
         # ------ Properties
         icon = wx.Icon()
-        icon.CopyFromBitmap(wx.Bitmap(SubtitleEditor.APPICON,
-                                      wx.BITMAP_TYPE_ANY))
+        icon.CopyFromBitmap(
+            wx.Bitmap(SubtitleEditor.APPICON, wx.BITMAP_TYPE_ANY)
+        )
         self.SetIcon(icon)
-        self.SetTitle(_('Subtitles Editor'))
+        self.SetTitle(_("Subtitles Editor"))
         self.SetMinSize((600, 400))
         self.SetSizer(sizbase)
         sizbase.Fit(self)
@@ -153,21 +162,22 @@ class SubtitleEditor(wx.Dialog):
             self.ckbx_autogen.SetValue(self.data["writeautomaticsub"])
             self.ckbx_embed.SetValue(self.data["embedsubtitle"])
             self.ckbx_skip_dl.SetValue(self.data["skip_download"])
-            deflang = ''.join(self.data["subtitleslangs"])
+            deflang = "".join(self.data["subtitleslangs"])
 
-            if deflang == 'all':
+            if deflang == "all":
                 self.cmbx_langs.SetSelection(1)
 
-            elif deflang in SubtitleEditor.SUBS_LANG:
+            elif deflang in self.SUBS_LANG:
                 self.cmbx_langs.SetSelection(2)
-                idx = list(SubtitleEditor.SUBS_LANG.keys()).index(deflang)
+                idx = list(self.SUBS_LANG.keys()).index(deflang)
                 self.listblang.SetSelection(idx)
 
             else:
                 self.cmbx_langs.SetSelection(3)
-                self.addlangs.SetValue(', '.join(self.data["subtitleslangs"]))
+                self.addlangs.SetValue(", ".join(self.data["subtitleslangs"]))
 
             self.on_langs(None)
+
     # ------------------------------------------------------------------#
 
     def default_setting(self, setcmbox=True):
@@ -192,6 +202,7 @@ class SubtitleEditor(wx.Dialog):
         self.ckbx_autogen.Disable()
         self.ckbx_embed.Disable()
         self.ckbx_skip_dl.Disable()
+
     # ------------------------------------------------------------------#
 
     def getvalue(self):
@@ -208,7 +219,7 @@ class SubtitleEditor(wx.Dialog):
 
         elif self.cmbx_langs.GetSelection() == 1:
             writesubtitles = True
-            subtitleslangs = ['all']
+            subtitleslangs = ["all"]
             writeautomaticsub = self.ckbx_autogen.GetValue()
             embedsubtitle = self.ckbx_embed.GetValue()
             skip_download = self.ckbx_skip_dl.GetValue()
@@ -217,8 +228,9 @@ class SubtitleEditor(wx.Dialog):
             writesubtitles = True
             idx = self.listblang.GetSelection()
             lang = self.listblang.GetString(idx)
-            langcode = [key for key, val in SubtitleEditor.SUBS_LANG.items()
-                        if val == lang]
+            langcode = [
+                key for key, val in self.SUBS_LANG.items() if val == lang
+            ]
             subtitleslangs = langcode
             writeautomaticsub = self.ckbx_autogen.GetValue()
             embedsubtitle = self.ckbx_embed.GetValue()
@@ -227,7 +239,7 @@ class SubtitleEditor(wx.Dialog):
         elif self.cmbx_langs.GetSelection() == 3:
             writesubtitles = True
             txt = self.addlangs.GetValue()
-            subtitleslangs = ''.join(txt.split()).split(',')
+            subtitleslangs = "".join(txt.split()).split(",")
             writeautomaticsub = self.ckbx_autogen.GetValue()
             embedsubtitle = self.ckbx_embed.GetValue()
             skip_download = self.ckbx_skip_dl.GetValue()
@@ -235,35 +247,41 @@ class SubtitleEditor(wx.Dialog):
         else:
             return self.data
 
-        return {'writesubtitles': writesubtitles,
-                'subtitleslangs': subtitleslangs,
-                'writeautomaticsub': writeautomaticsub,
-                'embedsubtitle': embedsubtitle,
-                'skip_download': skip_download
-                }
+        return {
+            "writesubtitles": writesubtitles,
+            "subtitleslangs": subtitleslangs,
+            "writeautomaticsub": writeautomaticsub,
+            "embedsubtitle": embedsubtitle,
+            "skip_download": skip_download,
+        }
+
     # ----------------------Event handler (callback)----------------------#
 
     def on_help(self, event):
         """
         event on button help
         """
-        msg = (_('Write in the text field on the side, one or more '
-                 'language codes of the\nsubtitles to download separated by '
-                 'commas, e.g. "en, ja, ar" for English,\nJapanese and '
-                 'Arabic respectively.\n\n'
-                 'You can use regex (regular expression), e.g. '
-                 '"en.*, ja, ar.*" where the\nasterisk preceded by the dot '
-                 'will allow you to download everything\n'
-                 'related to the subtitles of a certain language.\n\n'
-                 'You can prefix the language code with a "-" to exclude it '
-                 'from the\nrequested languages, e.g. "all, -it.*, -nl.*", '
-                 '-fr.*" will download all\nsubtitles except those in '
-                 'Italian, Dutch and French.'))
-        win = NormalTransientPopup(self,
-                                   wx.SIMPLE_BORDER,
-                                   msg,
-                                   SubtitleEditor.LGREEN,
-                                   SubtitleEditor.BLACK)
+        msg = _(
+            "Write in the text field on the side, one or more "
+            "language codes of the\nsubtitles to download separated by "
+            'commas, e.g. "en, ja, ar" for English,\nJapanese and '
+            "Arabic respectively.\n\n"
+            "You can use regex (regular expression), e.g. "
+            '"en.*, ja, ar.*" where the\nasterisk preceded by the dot '
+            "will allow you to download everything\n"
+            "related to the subtitles of a certain language.\n\n"
+            'You can prefix the language code with a "-" to exclude it '
+            'from the\nrequested languages, e.g. "all, -it.*, -nl.*", '
+            '-fr.*" will download all\nsubtitles except those in '
+            "Italian, Dutch and French."
+        )
+        win = NormalTransientPopup(
+            self,
+            wx.SIMPLE_BORDER,
+            msg,
+            SubtitleEditor.LGREEN,
+            SubtitleEditor.BLACK,
+        )
 
         # Show the popup right below or above the button
         # depending on available screen space...
@@ -273,6 +291,7 @@ class SubtitleEditor(wx.Dialog):
         win.Position(pos, (0, sz[1]))
 
         win.Popup()
+
     # --------------------------------------------------------------#
 
     def on_langs(self, event):
@@ -311,6 +330,7 @@ class SubtitleEditor(wx.Dialog):
             self.btn_help.Enable()
             self.btn_help.SetBackgroundColour(wx.Colour(SubtitleEditor.LGREEN))
             self.btn_help.SetForegroundColour(wx.Colour(SubtitleEditor.BLACK))
+
     # ------------------------------------------------------------------#
 
     def on_close(self, event):
@@ -318,6 +338,7 @@ class SubtitleEditor(wx.Dialog):
         Close this dialog without saving anything
         """
         event.Skip()
+
     # ------------------------------------------------------------------#
 
     def on_ok(self, event):

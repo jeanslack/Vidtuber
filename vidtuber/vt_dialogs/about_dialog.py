@@ -27,6 +27,7 @@ This file is part of Vidtuber.
 
 import wx
 import wx.adv
+
 from vidtuber.vt_sys import about_app
 
 
@@ -59,19 +60,28 @@ def show_about_dlg(parent, vidtuber_icon, aboutrel=about_app):
     info.AddTranslator("bovirus https://github.com/bovirus (it_IT)")
     info.AddTranslator("ChourS <ChourS2008@yandex.ru> (ru_RU)")
     info.AddTranslator("Roelof Berkepeis <roelof@imoma.eu> (nl_NL)")
-    info.AddTranslator("johannesdedoper https://github.com/johannesdedoper "
-                       "(nl_NL)")
+    info.AddTranslator(
+        "johannesdedoper https://github.com/johannesdedoper (nl_NL)"
+    )
     info.AddTranslator("Samuel http://littlesvr.ca/ostd/ (pt_BR)")
-    info.AddTranslator("katnatek from blogdrake https://www.blogdrake.net/ "
-                       "(es_ES)")
-    info.AddTranslator("katnatek from blogdrake https://www.blogdrake.net/ "
-                       "(es_CU)")
-    info.AddTranslator("katnatek from blogdrake https://www.blogdrake.net/ "
-                       "(es_MX)")
+    info.AddTranslator(
+        "katnatek from blogdrake https://www.blogdrake.net/ (es_ES)"
+    )
+    info.AddTranslator(
+        "katnatek from blogdrake https://www.blogdrake.net/ (es_CU)"
+    )
+    info.AddTranslator(
+        "katnatek from blogdrake https://www.blogdrake.net/ (es_MX)"
+    )
     info.AddTranslator("Phil Aug <philiaug@live.fr> (fr_FR)")
     info.AddTranslator("MaiJZ https://github.com/maijz128 (zh_CN)")
+    info.AddTranslator("coolvitto https://github.com/coolvitto (ja_JP)")
 
-    info.SetArtists(['WxPython Phoenix <wxpython-users@googlegroups.com>',
-                     'Gianluca Pernigotto <jeanlucperni@gmail.com>'])
+    info.SetArtists(
+        [
+            "WxPython Phoenix <wxpython-users@googlegroups.com>",
+            "Gianluca Pernigotto <jeanlucperni@gmail.com>",
+        ]
+    )
     wx.adv.AboutBox(info)
     # event.Skip()

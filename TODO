@@ -2,7 +2,8 @@
 --------------------
 URGENCY: to do soon
 --------------------
-
+Improve error handles on file operations during application exit (see Videomass).
+Fix background process using auto-restart (wx.EXEC_ASYNC) (see Videomass).
 --------------
 URGENCY: high
 --------------
